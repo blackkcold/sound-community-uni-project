@@ -5,3 +5,7 @@
 <p>The users system is still in developing</p>
 
 <a href="https://blackkcold.github.io/sound-community-uni-project/">Click to the Page<p></p></a>
+
+## Licensing and attribution
+
+Haoran Yang's separately owned, independently authored contributions only are offered under [MITNC-1.0](LICENSE.MITNC-1.0), including its NO CLAUDE reservation. The joint student project, other contributors' work, media, fonts and third-party software are **not** relicensed. See [licensing scope and original attribution](NOTICE.md).
